@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#333333">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Gadget Gallery</title>
+
+  <link rel="manifest" href="manifest.json">
+
+  <!-- jQuery (wajib sebelum jQuery Mobile) -->
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+  <!-- jQuery Mobile CSS -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+  <!-- jQuery Mobile JS -->
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- PAGE 1: GALLERY -->
+<div data-role="page" id="galleryPage">
+
+  <!-- Header -->
+  <header class="bg-dark text-white py-3">
+    <div class="container">
+      <h1 class="text-center">Smart Gadget Gallery</h1>
+    </div>
+  </header>
+
+  <!-- Product Section -->
+  <section id="courses" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4"><b>Featured Products</b></h2>
+      <div class="row g-4">
+        <!-- Cards akan generate melalui JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <a href="#aboutPage" class="btn btn-light" data-transition="slide">About</a>
+  </footer>
+
+</div> <!-- END PAGE 1 -->
+
+<!-- PAGE 2: ABOUT -->
+<div data-role="page" id="aboutPage">
+  <div data-role="header" data-theme="b">
+    <h1>About Smart Gadget Gallery</h1>
+  </div>
+
+  <div data-role="content" class="text-center p-4">
+    <p><strong>Smart Gadget Gallery</strong> is a web app showcasing the latest gadgets (phones, tablets, earbuds, smartwatches).</p>
+    <h4>Developer Info</h4>
+    <ul class="list-unstyled">
+      <li><strong>Name:</strong> Muhammad Ridhwan bin Rosli</li>
+      <li><strong>Matric Number:</strong> 13DIT24F1150</li>
+      <li><strong>Course:</strong> Web Design Technology</li>
+    </ul>
+    <a href="#galleryPage" data-role="button" data-transition="flip">Back to Gallery</a>
+  </div>
+
+  <div data-role="footer" data-theme="b">
+    <h4>© 2025 Smart Gadget Gallery</h4>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

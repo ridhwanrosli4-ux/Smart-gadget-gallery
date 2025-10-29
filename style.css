@@ -1,0 +1,67 @@
+
+h1 {
+	font-weight: 700;
+	font-size: 2rem;
+	letter-spacing: 1.5px;
+	color: #fff;
+}
+
+h2 {
+	font-weight: 700;
+	margin-bottom: 1.5rem;
+	color: #222;
+}
+
+.hero p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+}
+
+.modal-dialog {
+	max-width: 600px; /* ubah ikut saiz you nak */
+}
+
+.btn-primary {
+    background-color: #333;
+    border: none;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ffdf7e;
+    color: #333;
+}
+
+.card {
+	border: none;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+	transform: translateY(-10px);
+	box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-title {
+	font-weight: 600;
+	margin-top: 10px;
+}	
+
+.card-text {
+	color: #0d6efd;
+	font-size: 1rem;
+}
+
+.modal-img {
+	width: 300px;        /* sama saiz semua gambar */
+	height: 300px;       /* tetapkan tinggi juga */
+	object-fit: contain; /* pastikan gambar tak terdistort */
+	display: block;
+	margin: 0 auto;      /* center horizontal */
+}
+
+#modal-header {
+	margin: 0 auto;
+}
